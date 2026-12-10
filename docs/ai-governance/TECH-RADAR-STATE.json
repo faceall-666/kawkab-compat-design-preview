@@ -1,0 +1,31 @@
+{
+  "project_name": "faceall-666/kawkab-compat-design-preview",
+  "detected_stack": {
+    "languages": [
+      "HTML",
+      "Markdown"
+    ],
+    "frameworks_and_tools": [
+      "Static HTML/CSS/JavaScript"
+    ],
+    "product_type": "Kawkab compatibility design preview — illustrative results and simulated packages for review.",
+    "manifests": [],
+    "evidence_ref": "84c71420401e9fa9532a3974e1b0b8f589487183"
+  },
+  "quality_gates": [],
+  "last_checked_utc": "2026-12-10T12:29:08Z",
+  "next_due_utc": "2026-12-17T12:29:08Z",
+  "active_cli_versions": {
+    "claude": "2.1.306",
+    "codex": "0.147.0"
+  },
+  "radar_status": "completed",
+  "initial_run": "explicit_owner_request",
+  "model_availability": "Configured Owner-requested model IDs; account availability not invoked or verified.",
+  "validation_scope": "Governance syntax, preservation, timestamp, skill link, model routing; product gates discovered, not run for this documentation-only change.",
+  "source_inspection": {
+    "commit": "84c71420401e9fa9532a3974e1b0b8f589487183",
+    "tree_complete": true
+  },
+  "governance_validation_command": "python3 docs/ai-governance/validate.py"
+}
